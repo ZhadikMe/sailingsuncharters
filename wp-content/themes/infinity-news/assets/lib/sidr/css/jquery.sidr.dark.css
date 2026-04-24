@@ -1,0 +1,16 @@
+.sidr{background:#fcfcfc;display:block;position:fixed;top:0;height:100%;z-index:9999;width:340px;overflow-x:hidden;overflow-y:auto;box-shadow:0 0 25px rgba(0,0,0,.1);-webkit-box-shadow:0 0 25px rgba(0,0,0,.1);-moz-box-shadow:0 0 25px rgba(0,0,0,.1);-ms-box-shadow:0 0 25px rgba(0,0,0,.1);-o-box-shadow:0 0 25px rgba(0,0,0,.1)}.sidr.right{left:auto;right:-340px}.sidr.left{left:-340px;right:auto}.sidr{padding:20px}.admin-bar .sidr{padding-top:40px}#hamburger-one *,#hamburger-one *:before{transition:.25s ease-in-out}#hamburger-one{display:block;margin:20px auto;height:22px;position:relative;cursor:pointer}#hamburger-one span{background:#828282;display:block;position:absolute;left:8px;height:2px}#hamburger-one span:before{content:'';display:block;position:absolute;left:-8px;height:3px;width:3px;background:#000;border-radius:100%}#hamburger-one span:nth-of-type(1){width:30px;top:0}#hamburger-one span:nth-of-type(2){width:20px;top:6px}#hamburger-one span:nth-of-type(3){width:15px;top:12px}#hamburger-one span:nth-of-type(4){width:25px;top:18px}#hamburger-one:hover span:nth-of-type(1){width:36px}#hamburger-one:hover span:nth-of-type(2){width:26px}#hamburger-one:hover span:nth-of-type(3){width:11px}#hamburger-one:hover span:nth-of-type(4){width:31px}.sidr-close-holder{text-align:right;font-size:16px;text-transform:uppercase}.sidr-close-holder i{margin-left:5px;font-size:40px;vertical-align:middle}
+/*
+     FILE ARCHIVED ON 11:14:20 Jul 06, 2022 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 19:10:14 Apr 23, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.582
+  load_resource: 90.32
+  PetaboxLoader3.resolve: 62.883
+  PetaboxLoader3.datanode: 26.459
+*/
